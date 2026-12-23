@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Mohd Laraib — Project Engineer | DevOps Engineer at Wipro. GCP, AWS, Terraform, IAM, networking and CI/CD." />
+<meta name="description" content="Mohd Laraib — GCP Cloud Engineer. Project Engineer at Wipro, working on an enterprise GCP foundation platform with Terraform, IAM, Shared VPC and CI/CD. Open to GCP Cloud / Platform Engineer roles in India and remote." />
 <link rel="icon" href="data:," />
-<title>Mohd Laraib — Project Engineer | DevOps Engineer</title>
+<title>Mohd Laraib — GCP Cloud Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -284,6 +284,73 @@
     .reveal.in{animation:none}
     .cursor{display:none}
   }
+  .case-link{margin:18px 0 0}
+  .case-link a{color:var(--cyan);font-weight:700;text-decoration:none;
+    display:inline-flex;align-items:center;min-height:40px}
+  .case-link a:hover{text-decoration:underline}
+  .certs{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:1020px){.certs{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.certs{grid-template-columns:1fr}}
+  .cert-date{color:var(--muted);font-size:.9rem;margin:9px 0 0}
+  .cert-verify{margin:12px 0 0}
+  .cert-verify a{color:var(--cyan);font-weight:700;font-size:.92rem;text-decoration:none;
+    display:inline-flex;align-items:center;min-height:40px}
+  .cert-verify a:hover{text-decoration:underline}
+  .sim{border:1px solid var(--line2);border-radius:14px;overflow:hidden;
+    background:rgba(6,11,20,.72)}
+  .sim-bar{display:flex;align-items:center;gap:12px;padding:12px 20px;
+    border-bottom:1px solid var(--line);background:rgba(13,22,38,.75);
+    font-family:var(--font-m);font-size:.76rem;color:var(--faint)}
+  .sim-bar-note{margin-left:auto;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+  .sim-controls{display:flex;flex-wrap:wrap;gap:0;padding:18px 20px 0}
+  .sim-choice{font:inherit;font-weight:600;font-size:.92rem;color:var(--muted);cursor:pointer;
+    border:1px solid var(--line2);background:transparent;padding:10px 16px;min-height:44px;
+    margin-left:-1px;transition:color .2s,background .2s}
+  .sim-choice:first-child{margin-left:0;border-radius:9px 0 0 9px}
+  .sim-choice:last-child{border-radius:0 9px 9px 0}
+  .sim-choice:hover{color:var(--ink)}
+  .sim-choice[aria-pressed="true"]{color:var(--ink);background:rgba(56,225,255,.12);
+    box-shadow:inset 0 0 0 1px rgba(56,225,255,.45)}
+  .sim-steps{list-style:none;margin:0;padding:18px 20px 4px;display:grid;
+    grid-template-columns:repeat(4,1fr);gap:0}
+  .sim-steps li{border-top:2px solid var(--line2);padding:10px 14px 6px 0;
+    display:flex;flex-direction:column;gap:3px}
+  .sim-steps li[data-state="running"]{border-top-color:var(--amber)}
+  .sim-steps li[data-state="passed"]{border-top-color:var(--teal)}
+  .sim-steps li[data-state="failed"]{border-top-color:#f87171}
+  .sim-step-name{font-family:var(--font-m);font-size:.86rem;color:var(--ink)}
+  .sim-step-state{font-family:var(--font-m);font-size:.7rem;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--faint)}
+  .sim-steps li[data-state="passed"] .sim-step-state{color:var(--teal)}
+  .sim-steps li[data-state="failed"] .sim-step-state{color:#f87171}
+  .sim-status{color:var(--muted);margin:0;padding:10px 20px 16px;min-height:1.65em;font-size:.96rem}
+  .sim-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:0;
+    border-top:1px solid var(--line)}
+  .sim-panel{padding:20px}
+  .sim-panel:first-child{border-right:1px solid var(--line);background:rgba(4,8,15,.6)}
+  .sim-panel h3{font-family:var(--font-m);font-size:.72rem;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--faint);margin:0 0 10px;font-weight:600}
+  .sim-panel p{color:var(--muted);margin:0 0 18px;font-size:.96rem;line-height:1.65}
+  .sim-panel p:last-child{margin-bottom:0}
+  .sim-log{font-family:var(--font-m);font-size:.8rem;line-height:1.75;color:#c6d6e8;
+    margin:0;white-space:pre-wrap;word-break:break-word;max-height:340px;overflow:auto}
+  .sim-actions{display:flex;flex-wrap:wrap;gap:12px;padding:18px 20px 22px;
+    border-top:1px solid var(--line)}
+  .sim-actions .btn{font:inherit;cursor:pointer;border:0;padding:12px 22px;min-height:46px}
+  .sim-actions .btn.ghost{border:1px solid var(--line2)}
+  .sim-actions .btn[disabled]{opacity:.55;cursor:wait;transform:none}
+  @media (max-width:880px){
+    .sim-steps{grid-template-columns:repeat(2,1fr);gap:14px 0}
+    .sim-grid{grid-template-columns:1fr}
+    .sim-panel:first-child{border-right:0;border-bottom:1px solid var(--line)}
+  }
+  @media (max-width:560px){
+    .sim-choice{flex:1 1 100%;margin:0 0 -1px;border-radius:0}
+    .sim-choice:first-child{border-radius:9px 9px 0 0}
+    .sim-choice:last-child{border-radius:0 0 9px 9px}
+    .sim-actions .btn{flex:1 1 auto;justify-content:center}
+  }
+
 </style>
 </head>
 <body>
@@ -293,15 +360,14 @@
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="Mohd Laraib — back to top">
       <span class="mark" aria-hidden="true">ML</span>
-      <span>Mohd Laraib<small>Cloud · DevOps</small></span>
+      <span>Mohd Laraib<small>GCP Cloud Engineer</small></span>
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="#summary">Summary</a>
-      <a href="#journey">Journey</a>
       <a href="#work">Work</a>
+      <a href="#break-pipeline">Failure review</a>
+      <a href="#journey">Journey</a>
       <a href="#stack">Skills</a>
       <a href="#certs">Certifications</a>
-      <a href="#education">Education</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -315,100 +381,41 @@
 
   <div class="hero-in">
     <div>
-      <p class="eyebrow">GCP × AWS · DevOps</p>
-      <h1>From servers<br />to <span class="grad">cloud platforms.</span></h1>
-      <p class="hero-name">Mohd Laraib</p>
-      <p class="hero-role"><strong>Project Engineer | DevOps Engineer</strong> at Wipro</p>
-      <p class="hero-lede">Cloud platform work across <strong>GCP and AWS</strong> — Terraform, IAM, networking and CI/CD.</p>
-      <p class="seeking">Seeking a change.</p>
+      <p class="eyebrow">Mohd Laraib</p>
+      <h1>GCP Cloud<br /><span class="grad">Engineer</span></h1>
+      <p class="hero-role"><strong>Project Engineer</strong> at Wipro</p>
+      <p class="hero-lede">I work on an enterprise <strong>GCP foundation platform</strong> — Terraform-driven project lifecycle, IAM and least-privilege access, Shared VPC networking and CI/CD pipelines, with an operations background across Windows and Linux.</p>
+      <p class="seeking">Open to GCP Cloud / Platform Engineer roles in India and remote. DevOps roles also considered.</p>
       <div class="cta-row">
-        <a class="btn primary" href="#work">See the work <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/rabs177" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn ghost" href="https://github.com/codewithgulam" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn primary" href="mailto:tolaraib@gmail.com">Email me</a>
+        <a class="btn ghost" href="Mohd_Laraib_GCP_Cloud_Engineer_Resume_Public.pdf" download>Download résumé</a>
+        <a class="btn ghost" href="#work">See the work <span aria-hidden="true">→</span></a>
       </div>
     </div>
 
-    <div class="terminal" role="img" aria-label="Terminal showing a Terraform plan: least-privilege IAM, Shared VPC guarded by VPC Service Controls, Codefresh and Cloud Build pipelines.">
+    <div class="terminal" role="img" aria-label="Terminal showing a Terraform plan creating three resources: least-privilege IAM, a Shared VPC with host and service projects, and CI/CD pipelines. Plan: 3 to add, 0 to change, 0 to destroy.">
       <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>laraib@command-centre<span class="path">: ~/platform</span></span></div>
       <div class="term-body" id="termBody" aria-hidden="true"><span class="p">$</span> <span class="c">terraform plan -out=platform.tfplan</span>
 <span class="dim">Refreshing state…</span>
 
   <span class="key"># module.platform</span> will be <span class="add">created</span>
-  <span class="chg">~</span> iam_policy = <span class="add">"least-privilege"</span>
-  <span class="chg">~</span> shared_vpc = <span class="add">"guarded by VPC-SC"</span>
-  <span class="chg">~</span> pipelines  = <span class="add">"Codefresh · Cloud Build"</span>
+  <span class="add">+</span> iam_policy = <span class="add">"least-privilege"</span>
+  <span class="add">+</span> shared_vpc = <span class="add">"host and service projects"</span>
+  <span class="add">+</span> pipelines  = <span class="add">"Codefresh · Cloud Build"</span>
 
-<span class="c">Plan:</span> <span class="add">3 to add</span>, <span class="chg">0 to destroy</span>.</div>
+<span class="c">Plan:</span> <span class="add">3 to add</span>, 0 to change, 0 to destroy.</div>
     </div>
   </div>
 
   <div class="proof">
     <div class="proof-in">
-      <div class="cell"><div class="big">GCP <em>+</em> AWS</div><div class="lbl">Certified on<br />both clouds</div></div>
-      <div class="cell"><div class="big">Terraform</div><div class="lbl">Infrastructure<br />as code</div></div>
-      <div class="cell"><div class="big">IAM <em>+</em> VPC</div><div class="lbl">Identity &amp; network<br />guardrails</div></div>
-      <div class="cell"><div class="big">CI<em>/</em>CD</div><div class="lbl">Codefresh ·<br />Cloud Build</div></div>
+      <div class="cell"><div class="big">GCP ACE</div><div class="lbl">Associate Cloud Engineer<br />Feb 2025</div></div>
+      <div class="cell"><div class="big">AWS <em>Dev</em></div><div class="lbl">Developer – Associate<br />Aug 2026</div></div>
+      <div class="cell"><div class="big">Aug 2023</div><div class="lbl">GCP platform work<br />since</div></div>
+      <div class="cell"><div class="big">50<em>+</em> VMs</div><div class="lbl">Operations background<br />Windows · Linux</div></div>
     </div>
   </div>
 </div>
-
-<section id="summary" aria-labelledby="summary-h">
-  <div class="wrap">
-    <div class="sec-head reveal" style="margin-bottom:0">
-      <p class="sec-tag">Summary</p>
-      <h2 id="summary-h">Cloud &amp; DevOps, <span class="grad">platform-first.</span></h2>
-      <p class="sec-sub">DevOps Engineer at <strong>Wipro</strong> (designation: <strong>Project Engineer</strong>), working on an enterprise <strong>GCP foundation platform</strong> — Terraform workflows, IAM and least-privilege access, Shared VPC networking, and CI/CD pipelines. Certified on <strong>GCP and AWS</strong>, with a background as a <strong>Windows Server Administrator</strong> across Linux and Windows infrastructure operations.</p>
-      <ul class="tags"><li>GCP</li><li>AWS</li><li>Terraform</li><li>IAM</li><li>Shared VPC</li><li>CI/CD</li><li>Linux</li><li>Docker</li><li>Kubernetes</li></ul>
-    </div>
-  </div>
-</section>
-
-<section id="journey" aria-labelledby="journey-h">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="sec-tag">Journey</p>
-      <h2 id="journey-h">The path <span class="grad">so far.</span></h2>
-    </div>
-
-    <div class="journey">
-      <article class="stage reveal">
-        <div class="stage-node" aria-hidden="true">01</div>
-        <div class="stage-card">
-          <p class="stage-kind">Wipro · Role</p>
-          <h3>Windows Server Administrator</h3>
-          <p>Windows and Linux administration, Active Directory, DNS, monitoring and support for <strong>50+ virtual machines</strong> — learning how production systems behave, and how they break.</p>
-        </div>
-      </article>
-
-      <article class="stage reveal" style="--d:.08s">
-        <div class="stage-node" aria-hidden="true">02</div>
-        <div class="stage-card">
-          <p class="stage-kind">GCP Foundation</p>
-          <h3>Cloud Platform</h3>
-          <p>Terraform, IAM and service accounts, Shared VPC networking, CI/CD pipeline troubleshooting and project lifecycle workflows on an <strong>enterprise GCP foundation</strong>.</p>
-        </div>
-      </article>
-
-      <article class="stage reveal" style="--d:.16s">
-        <div class="stage-node" aria-hidden="true">03</div>
-        <div class="stage-card">
-          <p class="stage-kind">GCP + AWS</p>
-          <h3>Multi-Cloud Certified</h3>
-          <p>Google Cloud <strong>Associate Cloud Engineer</strong>, AWS Certified <strong>Developer – Associate</strong> and AWS Certified <strong>Cloud Practitioner</strong>.</p>
-        </div>
-      </article>
-
-      <article class="stage reveal" style="--d:.24s">
-        <div class="stage-node" aria-hidden="true">04</div>
-        <div class="stage-card">
-          <p class="stage-kind">Today · Wipro</p>
-          <h3>DevOps Engineer</h3>
-          <p>Designation: <strong>Project Engineer</strong> — focused on reliable cloud platforms, automation and cost-aware infrastructure. Seeking a change.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
 
 <section id="work" aria-labelledby="work-h">
   <div class="wrap">
@@ -427,7 +434,6 @@
         <span class="node"><b>Terraform</b>plan / apply</span><span class="to" aria-hidden="true">→</span>
         <span class="node hot"><b>GCP Foundation</b>projects · IAM · network</span>
       </div>
-      <ul class="tags"><li>GCP</li><li>Terraform</li><li>Codefresh</li><li>Cloud Build</li><li>IAM</li><li>Shared VPC</li><li>VPC Service Controls</li></ul>
     </article>
 
     <article class="case reveal">
@@ -440,7 +446,6 @@
         <span class="node"><b>Compute Engine</b>workloads</span><span class="to" aria-hidden="true">→</span>
         <span class="node hot"><b>IAM Roles</b>least privilege</span>
       </div>
-      <ul class="tags"><li>Terraform</li><li>GCP</li><li>Compute Engine</li><li>VPC</li><li>IAM</li></ul>
     </article>
 
     <article class="case reveal">
@@ -453,8 +458,288 @@
         <span class="node"><b>Health monitor</b>Python checks</span><span class="to" aria-hidden="true">→</span>
         <span class="node hot"><b>Self-healing</b>restart · rollback</span>
       </div>
-      <ul class="tags"><li>Docker</li><li>Django</li><li>Gunicorn</li><li>Python</li><li>GCP</li></ul>
+      <p class="case-link"><a href="https://github.com/codewithgulam/resilient-devops-framework" target="_blank" rel="noopener">View repository on GitHub ↗</a></p>
     </article>
+  </div>
+</section>
+
+<section id="break-pipeline" aria-labelledby="break-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">Failure review</p>
+      <h2 id="break-h">How I debug a <span class="grad">failed apply.</span></h2>
+      <p class="sec-sub">Three failures I see in GCP platform work, walked through the way I would handle them on a real ticket: read the log, isolate the cause, change one thing through review, verify. <strong>Sample data only</strong> — generic project and account names, no employer or client systems.</p>
+    </div>
+
+    <div class="sim reveal">
+      <div class="sim-bar">
+        <span class="sim-bar-title">pipeline-run · example-project</span>
+        <span class="sim-bar-note">simulation</span>
+      </div>
+
+      <div class="sim-controls" role="group" aria-label="Choose a failure to review">
+        <button type="button" class="sim-choice" data-scenario="iam" aria-pressed="true">IAM permission denied</button>
+        <button type="button" class="sim-choice" data-scenario="vpcsc" aria-pressed="false">VPC Service Controls</button>
+        <button type="button" class="sim-choice" data-scenario="lock" aria-pressed="false">State lock</button>
+      </div>
+
+      <ol class="sim-steps" aria-label="Pipeline stages">
+        <li data-step="0"><span class="sim-step-name">Pull request</span><span class="sim-step-state">waiting</span></li>
+        <li data-step="1"><span class="sim-step-name">Pipeline checks</span><span class="sim-step-state">waiting</span></li>
+        <li data-step="2"><span class="sim-step-name">terraform plan</span><span class="sim-step-state">waiting</span></li>
+        <li data-step="3"><span class="sim-step-name">terraform apply</span><span class="sim-step-state">waiting</span></li>
+      </ol>
+
+      <p class="sim-status" id="simStatus" role="status" aria-live="polite">Select a failure and run it to see the log and the diagnosis.</p>
+
+      <div class="sim-grid">
+        <div class="sim-panel">
+          <h3>Run log</h3>
+          <pre class="sim-log" id="simLog" tabindex="0" aria-label="Sample pipeline log">$ waiting to run…</pre>
+        </div>
+        <div class="sim-panel" id="simDiagnosis" hidden>
+          <h3>What I check first</h3>
+          <p id="simCheck"></p>
+          <h3>Root cause</h3>
+          <p id="simCause"></p>
+          <h3>Remediation</h3>
+          <p id="simFix"></p>
+        </div>
+      </div>
+
+      <div class="sim-actions">
+        <button type="button" class="btn primary" id="simRun">Run</button>
+        <button type="button" class="btn ghost" id="simFixRun" hidden>Apply remediation and re-run</button>
+        <button type="button" class="btn ghost" id="simReset">Reset</button>
+      </div>
+    </div>
+  </div>
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var scenarios = {
+    iam: {
+      name: "IAM permission denied",
+      failStep: 3,
+      log: [
+        "[14:02:11] pipeline: checks passed (fmt, validate, policy)",
+        "[14:02:48] terraform plan: 1 to add, 0 to change, 0 to destroy",
+        "[14:03:02] terraform apply platform.tfplan",
+        "[14:03:05] google_project_iam_member.platform: Creating...",
+        "",
+        "Error: Error creating IAM member:",
+        "  googleapi: Error 403: Permission",
+        "  'resourcemanager.projects.setIamPolicy' denied on",
+        "  resource 'projects/example-project' (or it may not exist).",
+        "  PERMISSION_DENIED",
+        "",
+        "[14:03:06] apply failed — 0 resources created, state unchanged"
+      ],
+      check: "Which identity the pipeline runs as, and what roles it holds on this project — then whether the plan touched IAM at all, since planning only needs read access and would not have caught this.",
+      cause: "The pipeline service account can read the project but holds no role that permits changing IAM policy. The failure only surfaces at apply, which is why the plan looked clean.",
+      fix: "Grant the narrowest role covering this change, scoped to the project, through a reviewed pull request. Not Owner, not Editor — the error is not a reason to widen access beyond the task.",
+      fixedLog: [
+        "[14:21:40] remediation merged: project-scoped role binding (PR reviewed)",
+        "[14:22:03] terraform apply platform.tfplan",
+        "[14:22:07] google_project_iam_member.platform: Creation complete after 4s",
+        "",
+        "Apply complete! Resources: 1 added, 0 changed, 0 destroyed.",
+        "[14:22:09] verified: binding present, no other policy changes in plan"
+      ]
+    },
+    vpcsc: {
+      name: "VPC Service Controls violation",
+      failStep: 3,
+      log: [
+        "[11:17:03] pipeline: checks passed (fmt, validate, policy)",
+        "[11:17:39] terraform plan: 1 to add, 0 to change, 0 to destroy",
+        "[11:17:52] terraform apply platform.tfplan",
+        "[11:17:55] google_storage_bucket.artifacts: Creating...",
+        "",
+        "Error: googleapi: Error 403: Request is prohibited by",
+        "  organization's policy. vpcServiceControlsUniqueIdentifier:",
+        "  example-violation-id",
+        "",
+        "[11:17:56] apply failed — request blocked before the API"
+      ],
+      check: "Whether the target project is inside a service perimeter, which services the perimeter restricts, and where the pipeline runs relative to it. The violation ID goes to the platform team, not into a retry loop.",
+      cause: "The project sits inside a VPC Service Controls perimeter and the pipeline calls the API from outside it. The control worked as designed; the change was never approved to cross the perimeter.",
+      fix: "Agree an ingress rule or access level for the pipeline identity with the perimeter owners, landed as a reviewed change. The perimeter itself stays intact — weakening it to unblock one apply is how data boundaries quietly disappear.",
+      fixedLog: [
+        "[15:04:18] remediation merged: ingress rule for pipeline identity (PR reviewed)",
+        "[15:05:01] terraform apply platform.tfplan",
+        "[15:05:07] google_storage_bucket.artifacts: Creation complete after 6s",
+        "",
+        "Apply complete! Resources: 1 added, 0 changed, 0 destroyed.",
+        "[15:05:09] verified: bucket inside perimeter, public access prevented"
+      ]
+    },
+    lock: {
+      name: "Terraform state lock",
+      failStep: 2,
+      log: [
+        "[09:41:22] pipeline: checks passed (fmt, validate, policy)",
+        "[09:41:31] terraform plan -out=platform.tfplan",
+        "[09:41:31] Acquiring state lock. This may take a few moments...",
+        "",
+        "Error: Error acquiring the state lock",
+        "",
+        "Lock Info:",
+        "  ID:        example-lock-id",
+        "  Operation: OperationTypeApply",
+        "  Who:       pipeline@example-project",
+        "  Created:   12 minutes ago",
+        "",
+        "[09:41:32] plan aborted — state untouched"
+      ],
+      check: "Whether the run holding the lock is still alive: pipeline status first, then the lock's age and owner. A lock is only stale once the run behind it is confirmed finished or failed.",
+      cause: "An earlier apply still holds the state lock — either genuinely running, or dead without releasing it. Forcing past it while a run is live risks two applies writing state concurrently.",
+      fix: "If the owning run is confirmed dead, clear the lock deliberately and re-run, noting it on the ticket. If it is alive, wait. The lock is the control, not the obstacle.",
+      fixedLog: [
+        "[09:58:44] owning run confirmed failed; stale lock cleared, noted on ticket",
+        "[09:59:02] terraform plan -out=platform.tfplan",
+        "[09:59:05] Acquiring state lock... done",
+        "[09:59:19] Refreshing state...",
+        "",
+        "Plan: 3 to add, 0 to change, 0 to destroy.",
+        "",
+        "[09:59:24] terraform apply platform.tfplan",
+        "[09:59:31] Apply complete! Resources: 3 added, 0 changed, 0 destroyed."
+      ]
+    }
+  };
+
+  var choices = document.querySelectorAll(".sim-choice");
+  var stepEls = document.querySelectorAll(".sim-steps li");
+  var status = document.getElementById("simStatus");
+  var log = document.getElementById("simLog");
+  var diagnosis = document.getElementById("simDiagnosis");
+  var check = document.getElementById("simCheck");
+  var cause = document.getElementById("simCause");
+  var fix = document.getElementById("simFix");
+  var runBtn = document.getElementById("simRun");
+  var fixBtn = document.getElementById("simFixRun");
+  var resetBtn = document.getElementById("simReset");
+  var current = "iam";
+  var timers = [];
+
+  function clearTimers(){ timers.forEach(clearTimeout); timers = []; }
+  function later(fn, ms){ if (reduced) { fn(); } else { timers.push(setTimeout(fn, ms)); } }
+  function setStep(i, state, label){
+    stepEls[i].dataset.state = state;
+    stepEls[i].querySelector(".sim-step-state").textContent = label;
+  }
+  function resetSteps(){ stepEls.forEach(function(_, i){ setStep(i, "waiting", "waiting"); }); }
+  function reset(message){
+    clearTimers();
+    resetSteps();
+    diagnosis.hidden = true;
+    fixBtn.hidden = true;
+    runBtn.disabled = false;
+    log.textContent = "$ waiting to run…";
+    status.textContent = message || "Select a failure and run it to see the log and the diagnosis.";
+  }
+
+  choices.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      choices.forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      current = btn.dataset.scenario;
+      reset("Selected: " + scenarios[current].name + ".");
+    });
+  });
+
+  function run(withFix){
+    clearTimers();
+    resetSteps();
+    diagnosis.hidden = true;
+    fixBtn.hidden = true;
+    runBtn.disabled = true;
+    var s = scenarios[current];
+    var failAt = withFix ? -1 : s.failStep;
+    status.textContent = withFix ? "Re-running after remediation…" : "Running…";
+    log.textContent = withFix ? "$ re-running with remediation in place…" : "$ opening pull request…";
+
+    var stepDelay = 600;
+    stepEls.forEach(function(_, i){
+      later(function(){
+        if (i === failAt) {
+          setStep(i, "failed", "failed");
+          log.textContent = s.log.join("\n");
+          check.textContent = s.check;
+          cause.textContent = s.cause;
+          fix.textContent = s.fix;
+          diagnosis.hidden = false;
+          fixBtn.hidden = false;
+          runBtn.disabled = false;
+          status.textContent = "Failed at " + stepEls[i].querySelector(".sim-step-name").textContent + ". Diagnosis is shown beside the log.";
+        } else if (failAt === -1 || i < failAt) {
+          setStep(i, "running", "running");
+          later(function(){
+            setStep(i, "passed", "passed");
+            if (i === stepEls.length - 1) {
+              log.textContent = s.fixedLog.join("\n");
+              runBtn.disabled = false;
+              status.textContent = "Run completed successfully. All stages passed.";
+            }
+          }, stepDelay * 0.7);
+        }
+      }, i * stepDelay);
+    });
+  }
+
+  runBtn.addEventListener("click", function(){ run(false); });
+  fixBtn.addEventListener("click", function(){ run(true); });
+  resetBtn.addEventListener("click", function(){ reset(); });
+})();
+</script>
+</section>
+
+<section id="journey" aria-labelledby="journey-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">Journey</p>
+      <h2 id="journey-h">The path <span class="grad">so far.</span></h2>
+    </div>
+
+    <div class="journey">
+      <article class="stage reveal">
+        <div class="stage-node" aria-hidden="true">01</div>
+        <div class="stage-card">
+          <p class="stage-kind">Dec 2022 – Aug 2023 · Wipro</p>
+          <h3>Windows Server Administrator</h3>
+          <p>Windows and Linux administration, Active Directory, DNS, monitoring and support for <strong>50+ virtual machines</strong> — learning how production systems behave, and how they break.</p>
+        </div>
+      </article>
+
+      <article class="stage reveal" style="--d:.08s">
+        <div class="stage-node" aria-hidden="true">02</div>
+        <div class="stage-card">
+          <p class="stage-kind">Aug 2023 – Present · Wipro</p>
+          <h3>GCP Cloud Platform</h3>
+          <p>Terraform, IAM and service accounts, Shared VPC networking, CI/CD pipeline troubleshooting and project lifecycle workflows on an <strong>enterprise GCP foundation</strong>.</p>
+        </div>
+      </article>
+
+      <article class="stage reveal" style="--d:.16s">
+        <div class="stage-node" aria-hidden="true">03</div>
+        <div class="stage-card">
+          <p class="stage-kind">Feb 2025 · Jul 2025 · Aug 2026</p>
+          <h3>Certified on both clouds</h3>
+          <p>Google Cloud <strong>Associate Cloud Engineer</strong> (Feb 2025), AWS Certified <strong>Cloud Practitioner</strong> (Jul 2025) and AWS Certified <strong>Developer – Associate</strong> (Aug 2026).</p>
+        </div>
+      </article>
+
+      <article class="stage reveal" style="--d:.24s">
+        <div class="stage-node" aria-hidden="true">04</div>
+        <div class="stage-card">
+          <p class="stage-kind">Today · Wipro</p>
+          <h3>Project Engineer, GCP platform</h3>
+          <p>Designation: <strong>Project Engineer</strong> — focused on reliable cloud platforms, automation and cost-aware infrastructure.</p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -521,13 +806,11 @@
     </div>
     <div class="certs">
       <article class="cert reveal"><div class="seal" aria-hidden="true">GCP</div>
-        <p class="issuer">Google Cloud</p><h3>Associate Cloud Engineer</h3></article>
+        <p class="issuer">Google Cloud</p><h3>Associate Cloud Engineer</h3><p class="cert-date">Issued Feb 2025 · Expires Feb 2028</p><p class="cert-verify"><a href="https://www.credly.com/badges/e44e61e8-54d4-46d3-852e-1bc0a527dea0" target="_blank" rel="noopener">Verify on Credly ↗</a></p></article>
       <article class="cert reveal" style="--d:.08s"><div class="seal" aria-hidden="true">AWS</div>
-        <p class="issuer">Amazon Web Services</p><h3>Certified Developer – Associate</h3></article>
+        <p class="issuer">Amazon Web Services</p><h3>Certified Developer – Associate</h3><p class="cert-date">Issued Aug 2026 · Expires Aug 2029</p><p class="cert-verify"><a href="https://www.credly.com/badges/e591fa5c-d189-4b03-a3cf-4e22b160314c" target="_blank" rel="noopener">Verify on Credly ↗</a></p></article>
       <article class="cert reveal" style="--d:.16s"><div class="seal" aria-hidden="true">AWS</div>
-        <p class="issuer">Amazon Web Services</p><h3>Certified Cloud Practitioner</h3></article>
-      <article class="cert reveal" style="--d:.24s"><div class="seal" aria-hidden="true">GH</div>
-        <p class="issuer">GitHub</p><h3>Copilot Foundations</h3></article>
+        <p class="issuer">Amazon Web Services</p><h3>Certified Cloud Practitioner</h3><p class="cert-date">Issued Jul 2025 · Expires Aug 2029</p><p class="cert-verify"><a href="https://www.credly.com/badges/600d5c3f-464f-4a4a-81f9-b69e6593cbf0" target="_blank" rel="noopener">Verify on Credly ↗</a></p></article>
     </div>
   </div>
 </section>
@@ -558,17 +841,19 @@
   <div class="finale-in">
     <p class="sec-tag reveal">Contact</p>
     <h2 class="reveal">Let’s <span class="grad">connect.</span></h2>
-    <p class="lede reveal">Seeking a change.</p>
+    <p class="lede reveal">The fastest way to reach me is email — or take the résumé with you.</p>
     <div class="cta-row reveal">
-      <a class="btn primary" href="https://www.linkedin.com/in/rabs177" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn primary" href="mailto:tolaraib@gmail.com">tolaraib@gmail.com</a>
+      <a class="btn ghost" href="Mohd_Laraib_GCP_Cloud_Engineer_Resume_Public.pdf" download>Download résumé</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/rabs177" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn ghost" href="https://github.com/codewithgulam" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
   <footer>
     <div class="foot-in">
-      <span><strong style="color:var(--ink)">Mohd Laraib</strong> · Project Engineer | DevOps Engineer</span>
+      <span><strong style="color:var(--ink)">Mohd Laraib</strong> · GCP Cloud Engineer · Project Engineer at Wipro</span>
       <nav class="foot-links" aria-label="Footer">
-        <a href="#summary">Summary</a><a href="#work">Work</a><a href="#stack">Skills</a>
+        <a href="#work">Work</a><a href="#break-pipeline">Failure review</a><a href="#journey">Journey</a>
       </nav>
     </div>
   </footer>
@@ -606,10 +891,10 @@
     var planHTML =
       '\n<span class="dim">Refreshing state…</span>\n\n' +
       '  <span class="key"># module.platform</span> will be <span class="add">created</span>\n' +
-      '  <span class="chg">~</span> iam_policy = <span class="add">"least-privilege"</span>\n' +
-      '  <span class="chg">~</span> shared_vpc = <span class="add">"guarded by VPC-SC"</span>\n' +
-      '  <span class="chg">~</span> pipelines  = <span class="add">"Codefresh · Cloud Build"</span>\n\n' +
-      '<span class="c">Plan:</span> <span class="add">3 to add</span>, <span class="chg">0 to destroy</span>.';
+      '  <span class="add">+</span> iam_policy = <span class="add">"least-privilege"</span>\n' +
+      '  <span class="add">+</span> shared_vpc = <span class="add">"host and service projects"</span>\n' +
+      '  <span class="add">+</span> pipelines  = <span class="add">"Codefresh · Cloud Build"</span>\n\n' +
+      '<span class="c">Plan:</span> <span class="add">3 to add</span>, 0 to change, 0 to destroy.';
     var started = false;
     function typeTerm(){
       if (started) return; started = true;
